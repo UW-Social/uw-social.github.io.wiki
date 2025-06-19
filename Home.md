@@ -1,1 +1,1 @@
-Welcome to the uw-social.github.io wiki!
+### Welcome to the uw-social.com wiki!
