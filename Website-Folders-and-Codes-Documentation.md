@@ -16,12 +16,13 @@ This document contains all necessary information about the technology stack, fea
 	- Profile management
 	- Achievements
 3. **Interface Display**
-	- Responsive design
+	- Mobile and Desktop web separate design
 	- Modern UI interface
 	- User-friendly navigation system
 ### Project Structure
 - **Frontend/**
 	- `src/components/`: Reusable components
+	- `src/components/mobile`: Mobile components
 	- `src/views/`: Page views
 	- `src/router/`: Route configuration (Firebase)
 	- `src/store/`: State management
@@ -31,3 +32,5 @@ This document contains all necessary information about the technology stack, fea
 - NPM install
 - Environment variables configuration (Github Secrets)
 ### Development Guidelines
+- Remember to "npm install"
+- Download a .env, into Frontend/
