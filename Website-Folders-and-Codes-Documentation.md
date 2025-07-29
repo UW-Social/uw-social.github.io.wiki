@@ -21,16 +21,17 @@ This document contains all necessary information about the technology stack, fea
 	- User-friendly navigation system
 ### Project Structure
 - **Frontend/**
-	- `src/components/`: Reusable components
-	- `src/components/mobile`: Mobile components
+	- `src/components/`: Reusable view components
+	- `src/components/mobile`: Mobile-version view components
 	- `src/views/`: Page views
-	- `src/router/`: Route configuration (Firebase)
-	- `src/store/`: State management
-	- `src/assets/`: Static assets (CSS)
-	- `src/types/`: Declaration of Event interface
+	- `src/router/`: Configurations of redirections within the website.
+	- `src/firebase/`: Firebase configurations (keys) (You can forget it)
+	- `src/stores/`: Some global storages (events, event revoke, tags, users)
+	- `src/assets/`: CSS styles
+	- `src/types/`: Declaration of Event and User types
 ### Deployment Requirements
 - NPM install
-- Environment variables configuration (Github Secrets)
+- .env (Environment variables configuration)
 ### Development Guidelines
 - Remember to "npm install"
 - Download a .env, into Frontend/
